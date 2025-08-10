@@ -15,7 +15,6 @@
     "dotenv": "^17.2.1",
     "drizzle-orm": "^0.44.4",
     "drizzle-zod": "^0.8.3",
-    "jsonwebtoken": "^9.0.2",
     "nuxt": "^4.0.3",
     "pg": "^8.16.3",
     "tailwindcss": "^4.1.11",
@@ -25,8 +24,10 @@
   },
   "devDependencies": {
     "@types/bcrypt": "^6.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
     "@types/pg": "^8.15.5",
     "drizzle-kit": "^0.31.4",
+    "jsonwebtoken": "^9.0.2",
     "tsx": "^4.20.3"
   }
 }
