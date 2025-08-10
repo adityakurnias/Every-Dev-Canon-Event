@@ -1,23 +1,37 @@
-# Nuxt Minimal Starter
+# Todos App - Nuxt & Drizzle ORM
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Ini adalah aplikasi to-do list *full-stack* yang dibangun dengan Nuxt. Website ini memiliki fitur autentikasi pengguna, sesi berbasis JWT, dan backend yang andal didukung oleh Drizzle ORM dan PostgreSQL.
+
+## 🛠️ Teknologi yang Digunakan
+
+- **Framework**: Nuxt
+- **Database ORM**: Drizzle ORM
+- **Database**: PostgreSQL
+- **Validasi**: Zod
+- **Autentikasi**: jsonwebtoken
+- **Styling**: Tailwind CSS
+- **Bahasa**: TypeScript
 
 ## Setup
 
-Make sure to install dependencies:
+### Prasyarat
+
+- Node.js (v20.x atau lebih tinggi direkomendasikan)
+- pnpm (atau manajer paket pilihan Anda: npm, yarn, bun)
+- Database PostgreSQL yang sedang berjalan.
+
+### 1. Clone repositori
 
 ```bash
-# npm
-npm install
+git clone https://github.com/adityakurnias/Every-Dev-Canon-Event.git
+cd Every-Dev-Canon-Event
+```
 
+### 2. Instal dependensi
+
+```bash
 # pnpm
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
 ## Development Server
