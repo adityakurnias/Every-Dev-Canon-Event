@@ -15,6 +15,13 @@
       "when": 1754762157462,
       "tag": "0001_left_prism",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1754832305387,
+      "tag": "0002_striped_mister_sinister",
+      "breakpoints": true
     }
   ]
 }

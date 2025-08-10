@@ -12,7 +12,7 @@ export const tables = pgTable("todos", {
   id: integer().primaryKey().generatedAlwaysAsIdentity(),
   owner_id: integer().references(() => users.id),
   title: varchar({ length: 300 }).notNull(),
-  desription: text(),
+  description: text(),
   completed: boolean().default(false),
   dueDate: timestamp({ withTimezone: true }),
   createdAt: timestamp({ withTimezone: true }).defaultNow().notNull(),
